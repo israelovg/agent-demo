@@ -10,7 +10,7 @@ provides:
   apis:
     - name: sales-discount-strategy-agent
       kind: a2a
-      ordId: customer.build:apiResource:sales-discount-strategy-3b73e.sales-discount-strategy-agent:v1
+      ordId: customer.build:apiResource:sales-discount-strategy-3b73e-EEE.sales-discount-strategy-agent:v1
 
 container:
   buildPath: .
@@ -22,7 +22,7 @@ requires:
     ordId: customer.build:apiResource:sales-discount-strategy-3b73e.sap-s4-slspricingconditionrecord-srv-mcp-server:v1
   - name: sap-s4-slspricingprocedure-srv-mcp-server
     kind: mcp-server
-    ordId: customer.build:apiResource:sales-discount-strategy-3b73e.sap-s4-slspricingprocedure-srv-mcp-server:v1
+    ordId: customer.build:apiResource:sales-discount-strategy-3b73e-EEE.sap-s4-slspricingprocedure-srv-mcp-server:v1
 
 probes:
   startup:

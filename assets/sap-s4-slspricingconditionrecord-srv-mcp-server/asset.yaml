@@ -18,4 +18,4 @@ provides:
   apis:
     - name: sap-s4-slspricingconditionrecord-srv-mcp-server
       kind: mcp-server
-      ordId: customer.build:apiResource:sales-discount-strategy-3b73e.sap-s4-slspricingconditionrecord-srv-mcp-server:v1
+      ordId: customer.build:apiResource:sales-discount-strategy-3b73e-EEE.sap-s4-slspricingconditionrecord-srv-mcp-server:v1
